@@ -30,16 +30,39 @@ void factorial_sum() {
     (void)acc;
 }
 
+void parity_count() {
+    int evens = 0, odds = 0;
+    for (int i = 1; i <= 20; ++i) {
+        if (i % 2 == 0) evens += 1; else odds += 1;
+    }
+    (void)evens;
+    (void)odds;
+}
+
+void center_digit() {
+    int n = 98765;
+    int digits = 0;
+    int temp = n;
+    while (temp > 0) { digits += 1; temp /= 10; }
+    for (int i = 1; i < digits / 2; ++i) n /= 10;
+    int center = n % 10;
+    (void)center;
+}
+
 extern "C" int hidden_hollow();
-extern "C" void golden_willow();
-extern "C" void eager_maple();
+extern "C" void swift_thicket();
+extern "C" void golden_maple();
+extern "C" void quiet_delta();
 
 int main() {
     absolute_diff();
     reverse_digits();
     max_of_two();
     factorial_sum();
-    golden_willow();
-    eager_maple();
+    parity_count();
+    center_digit();
+    swift_thicket();
+    golden_maple();
+    quiet_delta();
     return hidden_hollow();
 }
