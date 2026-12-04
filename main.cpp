@@ -23,13 +23,6 @@ void max_of_two() {
     (void)m;
 }
 
-void factorial_sum() {
-    int acc = 0;
-    int fact = 1;
-    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
-    (void)acc;
-}
-
 void parity_count() {
     int evens = 0, odds = 0;
     for (int i = 1; i <= 20; ++i) {
@@ -50,19 +43,20 @@ void center_digit() {
 }
 
 extern "C" int hidden_hollow();
-extern "C" void swift_thicket();
-extern "C" void golden_maple();
-extern "C" void quiet_delta();
+extern "C" void verdant_spruce();
+extern "C" void hidden_spruce();
+extern "C" void swift_marble();
+extern "C" void subtle_orbit();
 
 int main() {
     absolute_diff();
     reverse_digits();
     max_of_two();
-    factorial_sum();
     parity_count();
     center_digit();
-    swift_thicket();
-    golden_maple();
-    quiet_delta();
+    verdant_spruce();
+    hidden_spruce();
+    swift_marble();
+    subtle_orbit();
     return hidden_hollow();
 }
